@@ -1,6 +1,5 @@
 le lien de autre element in project:
-https://drive.google.com/drive/folders/1KascUEnHlr6JVnH-EkSI6poSLSZiKtks?usp=sharing
-
+https://drive.google.com/drive/folders/1KascUEnHlr6JVnH-EkSI6poSLSZiKtks?usp=drive_link
 ---
 
 # Prédiction du prix des voitures au Maroc
