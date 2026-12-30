@@ -1,4 +1,5 @@
-Great! Here's a polished and comprehensive README template for your project, highlighting your use of scikit-learn, CatBoost, FastAPI, static HTML/CSS/JS interface, and the overall structure:
+le lien de autre element in project:
+https://drive.google.com/drive/folders/1KascUEnHlr6JVnH-EkSI6poSLSZiKtks?usp=sharing
 
 ---
 
